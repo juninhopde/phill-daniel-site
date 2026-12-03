@@ -12,7 +12,7 @@ npm run dev
 
 ## Personalizar
 
-Edite textos, WhatsApp, oferta, perguntas, provas, redes e IDs de analytics em `src/content.js`. Troque fotos em `public/img` e vídeos em `public/video`. Os valores entre `[PREENCHER]` devem ser conferidos e substituídos antes da publicação. O site evita alegações de resultados, preços, tempo de experiência e credenciais sem confirmação.
+Edite textos, WhatsApp, oferta, perguntas, provas, redes e IDs de analytics em `src/content.js`. Troque fotos em `public/img` e vídeos em `public/video`. O conteúdo público usa descrições objetivas, sem alegações de resultados, preços, experiência ou credenciais que não tenham sido confirmados.
 
 Fotos fornecidas via WhatsApp são mantidas em JPEG e convertidas a WebP pelo script. Rode `npm run optimize:images` após trocar imagens. A foto de capa `public/img/coach.jpg` deve ser adicionada para substituir o fallback da galeria.
 
@@ -26,9 +26,9 @@ A URL prevista para este repositório é `https://juninhopde.github.io/phill-dan
 
 ## Antes de publicar
 
-- Preencher promessa, preço, formato, política, registro e dados de contato.
+- Revisar formato e condições do acompanhamento antes de divulgar informações comerciais específicas.
 - Confirmar autorização para uso das fotos e relatos.
 - Adicionar retrato do coach em `public/img/coach.jpg`.
-- Informar texto de privacidade/LGPD e responsável pelo tratamento.
+- Revisar o aviso de privacidade e os canais de contato antes da publicação.
 - Fazer revisão mobile e Lighthouse depois do deploy.
 
