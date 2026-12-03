@@ -1,5 +1,6 @@
 import { content } from './content.js';
 import './styles/main.css';
+import './styles/promo.css';
 
 const asset = (path) => import.meta.env.BASE_URL + path.replace(/^\//, '');
 const $ = (s, root = document) => root.querySelector(s);
