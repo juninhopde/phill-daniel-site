@@ -54,3 +54,7 @@
 @media(max-width:820px) { .ebooks-heading { display: block; margin: 28px 0 22px; } .ebooks-heading>p { margin-top: 14px; font-size: 12px; } .ebooks-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media(max-width:480px) { .ebooks-grid { grid-template-columns: 1fr; } .ebook-link { min-height: 82px; } }
 
+.ebook-link>span { max-width: calc(100% - 25px); color: #f1b846; font-size: 10px; font-weight: 800; letter-spacing: .08em; line-height: 1.4; text-transform: uppercase; }
+.ebook-link>strong { margin-top: 12px; font: 700 26px/1 var(--display); }
+.ebook-link>b { margin-top: 13px; }
+
