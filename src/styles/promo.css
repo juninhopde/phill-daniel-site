@@ -57,4 +57,10 @@
 .ebook-link>span { max-width: calc(100% - 25px); color: #f1b846; font-size: 10px; font-weight: 800; letter-spacing: .08em; line-height: 1.4; text-transform: uppercase; }
 .ebook-link>strong { margin-top: 12px; font: 700 26px/1 var(--display); }
 .ebook-link>b { margin-top: 13px; }
+.ebook-link.is-promo { border-color: #e5391c; background: linear-gradient(145deg, #2b1715 0%, #17191d 58%); box-shadow: inset 0 0 0 1px #e5391c35, 0 12px 32px #e5391c18; }
+.ebook-promo-badge { position: absolute; top: -10px; right: 14px; z-index: 1; padding: 6px 10px; background: #e5391c; color: #fff; font-size: 9px; font-style: normal; font-weight: 900; letter-spacing: .08em; transform: rotate(2deg); box-shadow: 0 4px 14px #e5391c55; }
+.ebook-link.is-promo>strong { color: #ffd166; font-size: 32px; }
+.ebook-link.is-promo>span { color: #fff2cc; }
+@media(prefers-reduced-motion:no-preference) { .ebook-link.is-promo .ebook-promo-badge { animation: ebook-promo-pulse 2.4s ease-in-out infinite; } }
+@keyframes ebook-promo-pulse { 0%,100% { box-shadow: 0 4px 14px #e5391c55; } 50% { box-shadow: 0 4px 24px #ff563d99; } }
 
