@@ -20,4 +20,22 @@
   .promo-copy li { font-size: 12px; }
   .promo-art { width: min(100%, 430px); max-height: none; margin: 0 auto; }
 }
+.plans { background: #f3f0ea; }
+.plans-heading { display: flex; justify-content: space-between; align-items: end; gap: 36px; margin: 38px 0 35px; }
+.plans-heading h2 { margin: 0; font: 700 clamp(42px, 5.2vw, 68px)/.94 var(--display); text-transform: uppercase; }
+.plans-heading h2 em { color: #e5391c; font-style: normal; }
+.plans-heading>p { max-width: 370px; color: #62656b; font-size: 13px; line-height: 1.7; }
+.plans-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.plan-card { min-height: 295px; display: flex; flex-direction: column; align-items: flex-start; padding: 25px; border: 1px solid #17191d24; background: #faf9f6; box-shadow: 0 10px 30px #11131708; }
+.plan-rank { color: #e5391c; font-size: 10px; font-weight: 800; letter-spacing: .09em; }
+.plan-card h3 { min-height: 27px; margin: 9px 0 4px; font: 700 25px/1.05 var(--display); text-transform: uppercase; }
+.plan-card p { margin: 5px 0 18px; color: #656970; font-size: 12px; line-height: 1.65; }
+.plan-card strong { font: 700 34px/1 var(--display); }
+.plan-card small { min-height: 20px; margin-top: 3px; color: #72757a; font-size: 10px; }
+.plan-card .button { margin-top: auto; padding: 12px 15px; font-size: 10px; }
+.plan-card-premium { background: #17191d; color: #f3f0ea; }
+.plan-card-premium p,.plan-card-premium small { color: #b7b8bb; }
+.plans-note { max-width: 820px; margin: 25px auto 0; color: #656970; text-align: center; font-size: 12px; line-height: 1.7; }
+@media(max-width: 820px) { .plans-heading { display: block; margin: 30px 0 22px; } .plans-heading>p { margin-top: 18px; font-size: 12px; } .plans-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .plan-card { min-height: 300px; padding: 17px; } .plan-card h3 { font-size: 21px; } .plan-card p { font-size: 11px; } }
+@media(max-width: 520px) { .plans-grid { grid-template-columns: 1fr; } .plan-card { min-height: 0; } .plan-card .button { margin-top: 20px; } }
 
