@@ -38,4 +38,19 @@
 .plans-note { max-width: 820px; margin: 25px auto 0; color: #656970; text-align: center; font-size: 12px; line-height: 1.7; }
 @media(max-width: 820px) { .plans-heading { display: block; margin: 30px 0 22px; } .plans-heading>p { margin-top: 18px; font-size: 12px; } .plans-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .plan-card { min-height: 300px; padding: 17px; } .plan-card h3 { font-size: 21px; } .plan-card p { font-size: 11px; } }
 @media(max-width: 520px) { .plans-grid { grid-template-columns: 1fr; } .plan-card { min-height: 0; } .plan-card .button { margin-top: 20px; } }
+.ebooks { background: radial-gradient(ellipse at 80% 20%, #22252a, transparent 42%), #111317; }
+.ebooks .section-kicker { color: #c5a05a; }
+.ebooks-heading { display: flex; justify-content: space-between; align-items: end; gap: 35px; margin: 35px 0 28px; }
+.ebooks-heading h2 { margin: 0; font: 700 clamp(44px, 6vw, 76px)/.92 var(--display); text-transform: uppercase; }
+.ebooks-heading h2 em { color: #f1b846; font-style: normal; }
+.ebooks-heading>p { max-width: 410px; color: #b8b9bc; font-size: 13px; line-height: 1.75; }
+.ebooks-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.ebook-link { min-height: 108px; padding: 20px 22px; border: 1px solid #ffffff2a; background: #ffffff08; display: flex; flex-direction: column; justify-content: space-between; transition: border-color .2s, background .2s, transform .2s; }
+.ebook-link:hover,.ebook-link:focus-visible { border-color: #e5391c; background: #e5391c12; transform: translateY(-2px); }
+.ebook-link>span { color: #f1b846; font-size: 10px; font-weight: 800; letter-spacing: .14em; }
+.ebook-link>b { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+.ebook-link i { color: #e5391c; font-size: 18px; font-style: normal; }
+.ebooks-note { margin: 22px 0 0; color: #999da3; font-size: 11px; }
+@media(max-width:820px) { .ebooks-heading { display: block; margin: 28px 0 22px; } .ebooks-heading>p { margin-top: 14px; font-size: 12px; } .ebooks-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:480px) { .ebooks-grid { grid-template-columns: 1fr; } .ebook-link { min-height: 82px; } }
 
