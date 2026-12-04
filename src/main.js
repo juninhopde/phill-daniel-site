@@ -10,7 +10,7 @@ const event = (name, data = {}) => { if (window.analyticsAllowed && typeof windo
 
 $('[data-hero-title]').innerHTML = content.hero.title.replace(/\[(.*?)\]/g, '<span class="placeholder">[$1]</span>').replace(/, <span/, ', <span');
 $('[data-hero-subtitle]').textContent = content.hero.subtitle;
-$('[data-hero-image]').src = content.hero.image;
+$('[data-hero-image]').src = asset(content.hero.image);
 $('[data-hero-image]').alt = content.hero.imageAlt;
 $('[data-proof-students]').textContent = content.proof.students;
 $('[data-app-title]').textContent = content.app.title;
